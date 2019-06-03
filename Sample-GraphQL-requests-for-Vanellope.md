@@ -28,7 +28,7 @@ mutation {
       "id": "6c14ad91-d6f2-4c19-82a3-261a9466ffdf",
       "name": "Diego",
       "last_name": "Niquefa",
-      "email": "niquefa.diego@gmail.com"
+      "email": "sample@gmail.com"
     }
   }
 }
