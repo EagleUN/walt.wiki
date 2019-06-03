@@ -2,7 +2,7 @@
 
 ## Request
 
-`
+```
 mutation {
   createUser(user: {
     name: "Diego",
@@ -17,10 +17,11 @@ mutation {
     email
   }
 }
-`
+```
+
 ## Response
 
-`
+```
 {
   "data": {
     "createUser": {
@@ -31,4 +32,4 @@ mutation {
     }
   }
 }
-`
+```
