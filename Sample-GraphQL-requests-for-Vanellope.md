@@ -61,3 +61,57 @@ query {
   }
 }
 ```
+
+# Query all users
+
+```
+query {
+  allUsers {
+    total 
+    list {
+      id 
+      name 
+      last_name 
+      email
+    }
+  }
+}
+```
+
+# Response
+
+```
+{
+  "data": {
+    "allUsers": {
+      "total": 4,
+      "list": [
+        {
+          "id": "e975a3e5-fdd6-45db-80df-a8f16fae9fea",
+          "name": "Christian",
+          "last_name": "Sanabria",
+          "email": "sample3@unal.edu.co"
+        },
+        {
+          "id": "77bd2e0f-50fe-4c58-9800-1db11035ef64",
+          "name": "Laura",
+          "last_name": "Santos",
+          "email": "sample2@unal.edu.co"
+        },
+        {
+          "id": "6b8cc5c8-72bd-48b2-bbe6-efc536e8f90f",
+          "name": "Juan Diego",
+          "last_name": "Moreno",
+          "email": "sample1@unal.edu.co"
+        },
+        {
+          "id": "6c14ad91-d6f2-4c19-82a3-261a9466ffdf",
+          "name": "Diego",
+          "last_name": "Niquefa",
+          "email": "sample@gmail.com"
+        }
+      ]
+    }
+  }
+}
+```
