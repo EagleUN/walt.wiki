@@ -137,6 +137,8 @@ mutation {
 
 # Get list of other users
 
+Returns a list of all users, except itself. Includes information of weather the user user follows and is being followed by each other user.
+
 # Request
 
 ```
