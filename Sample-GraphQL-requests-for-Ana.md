@@ -11,7 +11,9 @@ mutation {
 }
 ```
 ## Response
+```
 
+```
 # Query followers
 
 ## Request
@@ -26,6 +28,9 @@ query {
 ```
 
 ## Response
+```
+
+```
 
 # Query following
 
@@ -41,6 +46,9 @@ query {
 }
 ```
 ## Response
+```
+
+```
 
 # Query follow
 
@@ -55,6 +63,9 @@ query {
 }
 ```
 ## Response
+```
+
+```
 
 # Delete follow
 
@@ -68,4 +79,10 @@ mutation {
     followingId
   }
 }
+```
+
+## Response
+
+```
+
 ```
