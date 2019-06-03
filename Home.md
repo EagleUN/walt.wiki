@@ -1,5 +1,5 @@
 Welcome to Walt wiki
 
-Sample GraphQL queries
+Sample GraphQL requests:
 
-- vanellope
+- [Vanellope](https://github.com/EagleUN/walt/wiki/Sample-GraphQL-requests-for-Vanellope)
