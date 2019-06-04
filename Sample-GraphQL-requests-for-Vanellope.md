@@ -117,24 +117,31 @@ query {
 ```
 
 
-# Create new sessoin
+# Create new session
 
 ## Request
 
 ```
 mutation  {
-  createNewUserSession(userSession: { email: "niquefa.tomi@gmail.com", password:"supersecreto"} ) {
+  createNewUserSession(user: { email: "niquefa.rafael@gmail.com", password:"supersecreto"} ) {
     id
-    name
-    last_name
-    email
+    session
   }
 }
+
 ```
 
 ## Response
 
 ```
+{
+  "data": {
+    "createNewUserSession": {
+      "id": "4372071e-2472-47cb-92dd-f2d9499a8744",
+      "session": true
+    }
+  }
+}
 ```
 
 
