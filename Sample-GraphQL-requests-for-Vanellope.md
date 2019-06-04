@@ -136,3 +136,25 @@ mutation  {
 
 ```
 ```
+
+
+# Update user
+
+```
+mutation {
+  updateUser( user:{
+    name: "Rafael Alberto"
+    last_name: "Niquefa"
+    email: "niquefa.rafael@gmail.com"
+    password: "supersecreto"
+    password_confirmation: "supersecreto"
+  	current_password: "supersecreto"
+  }) {
+    id 
+    name 
+    last_name
+    email
+  }
+}
+
+```
