@@ -115,3 +115,24 @@ query {
   }
 }
 ```
+
+
+# Create new sessoin
+
+## Request
+
+```
+mutation  {
+  createNewUserSession(userSession: { email: "niquefa.tomi@gmail.com", password:"supersecreto"} ) {
+    id
+    name
+    last_name
+    email
+  }
+}
+```
+
+## Response
+
+```
+```
